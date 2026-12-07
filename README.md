@@ -14,9 +14,9 @@
 
 ## About Me
 
-I'm **Touch Sovannita**, a digital marketer from Cambodia who helps businesses reach the right audience and turn attention into measurable results.
+I'm **Touch Sovannita**, a digital marketer from Cambodia with hands-on experience managing social media, creating content, running digital ads, and producing video for brands.
 
-My work combines marketing strategy with a practical understanding of the web. I can build and customize landing pages, track conversions, and understand how websites work, so I can bridge the gap between marketing ideas and execution.
+I combine marketing strategy with practical execution: writing copy, planning posting schedules, shooting and editing video, and supporting live broadcasts. I also understand the web well enough to build and customize landing pages and track results.
 
 I am seeking a **Junior Digital Marketing** position where I can contribute to real campaigns and grow into a strategist who delivers measurable business impact.
 
@@ -33,8 +33,33 @@ I am seeking a **Junior Digital Marketing** position where I can contribute to r
 - Content Marketing & Copywriting
 - Social Media Marketing
 - Paid Advertising (Meta Ads, Google Ads)
-- Email Marketing
+- Video Production & Editing
 - Marketing Analytics & Reporting
+
+---
+
+## Work Experience
+
+**Digital Marketing Assistant** — Edson Care
+*Toul Kork, Phnom Penh · Sep 2025 – Nov 2025*
+- Managed content creation, copywriting, and structured posting schedules across digital marketing channels.
+- Applied digital advertising strategies to expand brand visibility and customer reach.
+- Produced marketing videos: studio lighting setup, video shooting, professional editing, and script writing.
+
+**IT Officer** — Lady Fashion Online Store
+*Sen Sok, Phnom Penh · Feb 2025 – Aug 2025*
+- Boosted and optimized live streams to increase organic reach, viewer retention, and audience engagement.
+- Handled end-to-end setup and troubleshooting for hardware, audio, and network during live broadcasts.
+
+**Admin Page Manager** — Water & Electrical Services
+*Russey Keo, Phnom Penh · Jan 2024 – Aug 2024*
+- Managed Facebook page operations, publishing updates and maintaining brand presence.
+- Handled customer inquiries, direct messaging, and booking coordination.
+
+**Graphic Designer** — Hongtal Yinshua
+*Chaom Chau 2, Phnom Penh · Dec 2025 – Oct 2026*
+- Designed print materials such as posters, vouchers, calendars, and product labels with consistent layout, typography, and color.
+- Coordinated with team and production staff to deliver design tasks on schedule.
 
 ---
 
