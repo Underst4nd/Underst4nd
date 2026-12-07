@@ -101,16 +101,23 @@ Graduation: **2026**
 
 ## Contact Me
 
+## Contact Me
+
 <div align="center">
 
 <a href="mailto:sovannita188780@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-sovannita188780@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://t.me/mcdonalddeu">
+<img src="https://img.shields.io/badge/Telegram-@mcdonalddeu-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
 
 <a href="https://github.com/m0ohwwa">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-m0ohwwa-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
+**📍 Phnom Penh, Cambodia**
 
+</div>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:2563EB,100:0EA5E9"/>
