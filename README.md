@@ -111,10 +111,11 @@ Graduation: **2026**
 <img src="https://img.shields.io/badge/Telegram-@mcdonalddeu-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
 
-<img src="https://img.shields.io/badge/GitHub-m0ohwwa-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://web.facebook.com/mcdonalddeu">
+<img src="https://img.shields.io/badge/Facebook-mcdonalddeu-0866FF?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
 
-**📍 Phnom Penh, Cambodia**
+**📍 St. 156z, Tuek L'ak 1, Tuol Kouk, Phnom Penh, Cambodia**
 
 </div>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:2563EB,100:0EA5E9"/>
