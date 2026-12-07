@@ -67,7 +67,7 @@ I am seeking a **Junior Digital Marketing** position where I can contribute to r
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SEO-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://sl.bing.net/hugBbyQGHvg"/>
 <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white"/>
 <img src="https://img.shields.io/badge/Meta%20Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white"/>
 <img src="https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
