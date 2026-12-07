@@ -101,8 +101,6 @@ Graduation: **2026**
 
 ## Contact Me
 
-## Contact Me
-
 <div align="center">
 
 <a href="mailto:sovannita188780@gmail.com">
@@ -113,7 +111,6 @@ Graduation: **2026**
 <img src="https://img.shields.io/badge/Telegram-@mcdonalddeu-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
 
-<a href="https://github.com/m0ohwwa">
 <img src="https://img.shields.io/badge/GitHub-m0ohwwa-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
